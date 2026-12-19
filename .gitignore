@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# MLflow tracking database and experiment artifacts
+Notebook/mlflow.db
+Notebook/mlruns/
+
+# Project virtual environment
+nexora_env/
